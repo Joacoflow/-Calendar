@@ -2,28 +2,30 @@
   "recipient": "Andrea Rissi",
   "sender": "Joaquín",
   "days": [
-    {
-      "day": 9,
-      "icon": "💌",
-      "title": "El comienzo de algo bonito",
-      "message": "Andrea, preparé este calendario para compartir un pequeño detalle contigo cada día hasta que termine diciembre. Espero que cada sorpresa te saque una sonrisa. ¡Bienvenida!"
-    },
-    {
-      "day": 10,
-      "icon": "🎵",
-      "title": "Una canción para ti",
-      "message": "Hoy te regalo una canción. Escúchala cuando tengas un momento tranquilo y disfrútala a tu ritmo.",
-      "song": {
-        "name": "Lover — Taylor Swift",
-        "url": "https://open.spotify.com/search/Lover%20%E2%80%94%20Taylor%20Swift"
-      }
-    },
-    {
-      "day": 11,
-      "icon": "🌷",
-      "title": "Flores que no se marchitan",
-      "message": "Un ramito virtual para alegrarte el día. Que hoy encuentres un montón de pequeñas razones para sonreír. 🌷 🌸 🌷"
-    },
+    
+{
+  "day": 9,
+  "icon": "💌",
+  "title": "Un detallito para ti",
+  "message": "Hola, Andre. Perdón si no son regalos que digas «¡nicagando!», JAJAJA. Son normalitos, pero esto ya estaba pensando en hacértelo desde hace tiempo.\n\nQuiero que cada vez que entres a gestión o te levantes puedas ver tu sorpresita, en vez de estar en TikTok, ¿sí?\n\nTQM, Andre. Gracias por todo. ♡"
+},
+{
+  "day": 10,
+  "icon": "☕",
+  "title": "Vale por un Juan Valdez",
+  "message": "Hola, Andre. El día de hoy empezamos a trabajar nuevamente después del feriado. ¡Espero que te vaya bien, sí!\n\nHoy te estás ganando un vale para tomar un Juan Valdez y pasear juntos. Espero que te mejores pronto de la gripe, ¿sí?\n\nTQM, mi chiquita hermosa. ♡"
+},
+{
+  "day": 11,
+  "icon": "🎬",
+  "title": "¿Cine o caminata?",
+  "message": "Hola, Richi. Hoy, si quieres, podemos ir al cine o caminar hasta tu casa haciendo cosas bonitas, amorcito. Me comentas al WhatsApp, ¿sí?\n\nIgual quería dedicarte una canción para que la escuches y te acuerdes de mí. ¡RICHIIIIII! ♡",
+  "song": {
+    "name": "Bésame — Ricardo Montaner",
+    "url": "https://open.spotify.com/search/Besame%20Ricardo%20Montaner"
+  }
+},
+
     {
       "day": 12,
       "icon": "📸",
