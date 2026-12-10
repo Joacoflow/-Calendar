@@ -885,3 +885,258 @@ footer span {
     object-fit: contain;
     border-radius: 14px;
 }
+
+
+/* ====================================
+   PORTADA NAVIDEÑA PARA RICHI
+   ==================================== */
+
+#welcomeDoor {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    border: none;
+    border-radius: 0;
+    padding: 25px;
+    color: #78374f;
+    background-color: #f3d6e2;
+    background-image: radial-gradient(
+        #bf829f88 0.8px,
+        transparent 0.8px
+    );
+    background-size: 15px 15px;
+    overflow-y: auto;
+    box-shadow: none;
+}
+
+#welcomeDoor[open] {
+    display: grid;
+    place-items: center;
+}
+
+#welcomeDoor:not([open]) {
+    display: none;
+}
+
+.welcome-content {
+    text-align: center;
+    width: 100%;
+    max-width: 420px;
+    padding: 20px 0;
+}
+
+.welcome-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #965471;
+    margin: 0 0 18px;
+}
+
+#welcomeTitle {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(28px, 6vw, 42px);
+    line-height: 1.2;
+    margin: 0 0 30px;
+}
+
+#welcomeTitle em {
+    color: #ad5279;
+}
+
+.door-frame {
+    position: relative;
+    display: block;
+    width: 190px;
+    height: 290px;
+    padding: 9px;
+    margin: 0 auto;
+    border: 2px solid #c7a172;
+    border-radius: 110px 110px 5px 5px;
+    background: #fff2df;
+    box-shadow: 0 15px 40px #9d547435;
+    perspective: 900px;
+    cursor: pointer;
+    overflow: visible;
+    transition: transform 0.3s;
+}
+
+.door-frame:hover {
+    transform: translateY(-5px);
+}
+
+.door-frame:disabled {
+    opacity: 1;
+}
+
+.door-leaf {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 100px 100px 3px 3px;
+    background: repeating-linear-gradient(
+        90deg,
+        #bb5d83 0,
+        #bb5d83 39px,
+        #a44970 40px,
+        #bb5d83 42px
+    );
+    border: 1px solid #9d4569;
+    transform-origin: left center;
+    transition: transform 0.85s ease;
+    backface-visibility: hidden;
+}
+
+.door-frame.opening {
+    background: radial-gradient(
+        ellipse at center,
+        #ffffff,
+        #f5cfda,
+        #e3a6be
+    );
+}
+
+.door-frame.opening .door-leaf {
+    transform: rotateY(-105deg);
+}
+
+.door-wreath {
+    position: absolute;
+    top: 42px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 68px;
+    height: 68px;
+    border: 11px dashed #728568;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 3px #68795e;
+}
+
+.wreath-bow {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 32px;
+}
+
+.door-name {
+    position: absolute;
+    top: 135px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    padding: 10px 17px;
+    background: #fff4e5;
+    color: #9c4e71;
+    border-radius: 3px;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    box-shadow: 0 4px 12px #73344b30;
+    white-space: nowrap;
+}
+
+.door-knob {
+    position: absolute;
+    right: 14px;
+    top: 70%;
+    width: 13px;
+    height: 13px;
+    background: linear-gradient(
+        135deg,
+        #f7dda0,
+        #b98c45
+    );
+    border-radius: 50%;
+    box-shadow: 0 2px 4px #693c3c55;
+}
+
+.welcome-instruction {
+    font-size: 12px;
+    color: #8b4665;
+    margin: 22px 0 24px;
+    animation: welcomePulse 2s infinite;
+}
+
+@keyframes welcomePulse {
+    0%, 100% {
+        opacity: 0.65;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.welcome-date {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #995c76;
+}
+
+.welcome-footer {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    margin-top: 15px;
+    color: #995c76;
+}
+
+/* CALENDARIO MÁS MINIMALISTA */
+
+.hero {
+    box-shadow: 0 6px 25px #993a6110;
+}
+
+.day {
+    border-radius: 14px;
+    box-shadow: none;
+}
+
+.decoracion-navidad {
+    box-shadow: 0 6px 25px #993a6110;
+}
+
+.gif-navidad {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 480px) {
+    .door-frame {
+        width: 165px;
+        height: 255px;
+    }
+
+    .door-name {
+        top: 125px;
+    }
+
+    .welcome-content {
+        padding: 10px 0;
+    }
+
+    .welcome-eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .door-leaf {
+        transition: none;
+    }
+
+    .welcome-instruction {
+        animation: none;
+    }
+}
