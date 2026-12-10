@@ -1,21 +1,221 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#fff2f6">
-<title>December with Andrea | 23 sorpresas</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#fff2f6">
+
+    <title>December with Andrea | 23 sorpresas</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
 </head>
+
 <body>
-<div class="snow" id="snow" aria-hidden="true"></div>
-<header class="top"><span class="brand">✳ &nbsp; D E C E M B E R</span><span class="tag">EDICIÓN 2026</span></header>
-<main class="wrap">
-<section class="hero">
-<div class="hero-art" aria-hidden="true"><span>✧</span><div class="gift"><i></i><b></b></div><span>✦</span></div>
-<p class="eyebrow">DEL 9 AL 31 DE DICIEMBRE</p><h1>December with <em>Andrea</em></h1><p class="intro">23 días, 23 pequeños detalles y muchos momentos por recordar.</p><p class="dedication">Para <strong id="recipient">Andrea Rissi</strong> · De <span id="sender">Joaquín</span> ♡</p>
-<div class="hero-actions"><button id="todayBtn" class="primary" disabled> Abrir sorpresa de hoy <span aria-hidden="true">✧</span></button><button id="snowBtn" class="secondary" aria-pressed="true">❄ Nieve activada</button></div>
-</section>
-<section class="status" aria-label="Estado del calendario"><div><p class="eyebrow" id="countLabel">PRÓXIMA SORPRESA</p><div class="count" id="countdown" aria-live="off">-- : -- : --</div><small>Hora de Lima, Perú</small></div><div><p class="eyebrow">TUS SORPRESAS</p><div class="progress-line"><strong id="progressText">0 / 23</strong><span>abiertas</span></div><progress id="progress" value="0" max="23"></progress></div></section>
-<section class="calendar-section"><div class="section-head"><div><p class="eyebrow">UN DETALLE CADA DÍA</p><h2>Tu calendario</h2></div><span class="month">DICIEMBRE '26</span></div><div class="legend"><span><i class="dot available"></i> Disponible</span><span><i class="dot opened"></i> Abierto</span><span><i class="dot locked"></i> Por llegar</span></div><div id="calendar" class="calendar" aria-label="Días del calendario"></div><p id="error" role="alert" hidden></p></section>
-<footer>Hecho con cariño, para cerrar el año de una manera especial. <span>♡</span></footer>
-</main>
-<dialog id="surpriseDialog"><div class="dialog-inner"><button class="close" id="closeDialog" aria-label="Cerrar sorpresa">×</button><p class="eyebrow" id="modalDate"></p><div class="modal-icon" id="modalIcon" aria-hidden="true"></div><h2 id="modalTitle"></h2><p id="modalMessage" class="message"></p><div id="modalExtras"></div><button class="primary" id="doneBtn">Guardar este momento ♡</button></div></dialog>
-</body></html>
+
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <header class="top">
+        <span class="brand">✳ D E C E M B E R</span>
+        <span class="tag">EDICIÓN 2026</span>
+    </header>
+
+    <main class="wrap">
+
+        <!-- PRESENTACIÓN PRINCIPAL -->
+
+        <section class="hero">
+
+            <div class="hero-art" aria-hidden="true">
+                <span>✧</span>
+                <div class="gift">
+                    <i></i>
+                    <b></b>
+                </div>
+                <span>✦</span>
+            </div>
+
+            <p class="eyebrow">
+                DEL 9 AL 31 DE DICIEMBRE
+            </p>
+
+            <h1>December with <em>Andrea</em></h1>
+
+            <p class="intro">
+                23 días, 23 pequeñas sorpresas y muchos
+                momentos por recordar.
+            </p>
+
+            <p class="dedication">
+                Para <strong id="recipient">Andrea Rissi</strong>
+                · De <span id="sender">Joaquín</span> ♡
+            </p>
+
+            <div class="hero-actions">
+
+                <button id="todayBtn" class="primary" disabled>
+                    Abrir sorpresa de hoy ✧
+                </button>
+
+                <button id="snowBtn" class="secondary"
+                        aria-pressed="true">
+                    ❄ Nieve activada
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CONTADOR Y PROGRESO -->
+
+        <section class="status" aria-label="Estado del calendario">
+
+            <div>
+                <p class="eyebrow" id="countLabel">
+                    PRÓXIMA SORPRESA
+                </p>
+
+                <div class="count" id="countdown">
+                    -- : -- : --
+                </div>
+
+                <small>Hora de Lima, Perú</small>
+            </div>
+
+            <div>
+                <p class="eyebrow">TUS SORPRESAS</p>
+
+                <div class="progress-line">
+                    <strong id="progressText">0 / 23</strong>
+                    <span>abiertas</span>
+                </div>
+
+                <progress id="progress" value="0" max="23">
+                </progress>
+            </div>
+
+        </section>
+
+        <!-- CALENDARIO Y DECORACIÓN -->
+
+        <div class="calendario-layout">
+
+            <section class="calendar-section">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">UN DETALLE CADA DÍA</p>
+                        <h2>Tu calendario</h2>
+                    </div>
+
+                    <span class="month">DICIEMBRE '26</span>
+
+                </div>
+
+                <div class="legend">
+                    <span>
+                        <i class="dot available"></i> Disponible
+                    </span>
+                    <span>
+                        <i class="dot opened"></i> Abierto
+                    </span>
+                    <span>
+                        <i class="dot locked"></i> Por llegar
+                    </span>
+                </div>
+
+                <div id="calendar" class="calendar"
+                     aria-label="Días del calendario">
+                </div>
+
+                <p id="error" role="alert" hidden></p>
+
+            </section>
+
+            <!-- DECORACIÓN NAVIDEÑA -->
+
+            <aside class="decoracion-navidad">
+
+                <div class="luces-navidad" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p class="eyebrow">CHRISTMAS MAGIC</p>
+
+                <div class="marco-navidad">
+                    <img src="navidad.gif"
+                         alt="Decoración navideña animada"
+                         class="gif-navidad">
+                </div>
+
+                <h3>Merry Christmas</h3>
+
+                <p class="nombre-andrea">Andrea ♡</p>
+
+                <div class="separador">✧ ─── ♡ ─── ✧</div>
+
+                <p class="mensaje-navidad">
+                    Que cada día de diciembre tenga
+                    un pequeño motivo para sonreír.
+                </p>
+
+                <div class="estrellas" aria-hidden="true">
+                    ✨ 🎀 🎄 🎀 ✨
+                </div>
+
+                <p class="fecha-especial">
+                    09.12.2026 — 31.12.2026
+                </p>
+
+            </aside>
+
+        </div>
+
+        <footer>
+            Hecho con cariño, para cerrar el año
+            de una manera especial. <span>♡</span>
+        </footer>
+
+    </main>
+
+    <!-- VENTANA DE SORPRESAS -->
+
+    <dialog id="surpriseDialog">
+
+        <div class="dialog-inner">
+
+            <button class="close" id="closeDialog"
+                    aria-label="Cerrar sorpresa">
+                ×
+            </button>
+
+            <p class="eyebrow" id="modalDate"></p>
+
+            <div class="modal-icon" id="modalIcon"
+                 aria-hidden="true"></div>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalMessage" class="message"></p>
+
+            <div id="modalExtras"></div>
+
+            <button class="primary" id="doneBtn">
+                Guardar este momento ♡
+            </button>
+
+        </div>
+
+    </dialog>
+
+</body>
+</html>
