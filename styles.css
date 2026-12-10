@@ -867,15 +867,21 @@ footer span {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
     *, *::before, *::after {
         animation: none !important;
         transition: none !important;
     }
 
     .snow,
-    .confetti,
-    .gif-navidad {
+    .confetti {
         display: none;
     }
+}
+
+.gif-navidad {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 14px;
 }
