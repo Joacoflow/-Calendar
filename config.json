@@ -1,0 +1,173 @@
+{
+  "recipient": "Andrea Rissi",
+  "sender": "Joaquín",
+  "days": [
+    {
+      "day": 9,
+      "icon": "💌",
+      "title": "El comienzo de algo bonito",
+      "message": "Andrea, preparé este calendario para compartir un pequeño detalle contigo cada día hasta que termine diciembre. Espero que cada sorpresa te saque una sonrisa. ¡Bienvenida!"
+    },
+    {
+      "day": 10,
+      "icon": "🎵",
+      "title": "Una canción para ti",
+      "message": "Hoy te regalo una canción. Escúchala cuando tengas un momento tranquilo y disfrútala a tu ritmo.",
+      "song": {
+        "name": "Lover — Taylor Swift",
+        "url": "https://open.spotify.com/search/Lover%20%E2%80%94%20Taylor%20Swift"
+      }
+    },
+    {
+      "day": 11,
+      "icon": "🌷",
+      "title": "Flores que no se marchitan",
+      "message": "Un ramito virtual para alegrarte el día. Que hoy encuentres un montón de pequeñas razones para sonreír. 🌷 🌸 🌷"
+    },
+    {
+      "day": 12,
+      "icon": "📸",
+      "title": "Un recuerdo especial",
+      "message": "A veces los momentos más sencillos son los que más se quedan con nosotros. Hoy quiero celebrar esos pequeños recuerdos que compartimos."
+    },
+    {
+      "day": 13,
+      "icon": "🎟️",
+      "title": "Un plan pendiente",
+      "message": "Este detalle es una invitación a elegir juntos un plan sencillo: caminar, comer algo rico o conversar sin prisa. Tú también puedes proponer uno."
+    },
+    {
+      "day": 14,
+      "icon": "💗",
+      "title": "Tres cosas que valoro de ti",
+      "message": "Tu manera de ser, los momentos que compartimos y la oportunidad de seguir conociéndote. Gracias por ser tú."
+    },
+    {
+      "day": 15,
+      "icon": "🎙️",
+      "title": "Un mensaje para escuchar",
+      "message": "Hoy quería dejarte un mensaje diferente. Que tengas un bonito día y encuentres tiempo para hacer algo que te guste."
+    },
+    {
+      "day": 16,
+      "icon": "🧸",
+      "title": "Un abrazo en forma de detalle",
+      "message": "Este pequeño osito virtual viene con un deseo: que hoy tengas un día tranquilo, bonito y lleno de cosas buenas."
+    },
+    {
+      "day": 17,
+      "icon": "🧩",
+      "title": "Elige nuestro próximo plan",
+      "message": "Hoy tú eliges. No hay respuesta incorrecta: lo importante es que sea un plan que ambos disfrutemos.",
+      "quiz": {
+        "question": "¿Qué plan te gustaría hacer?",
+        "options": [
+          "Una película",
+          "Salir a comer",
+          "Pasear y conversar"
+        ],
+        "answers": [
+          "¡Buena idea! Podemos elegir la película juntos.",
+          "¡Me gusta! Elegimos un lugar que nos guste a ambos.",
+          "¡Perfecto! Un paseo tranquilo siempre es un buen plan."
+        ]
+      }
+    },
+    {
+      "day": 18,
+      "icon": "🍫",
+      "title": "Una pausa dulce",
+      "message": "Ojalá hoy puedas darte un gustito, escuchar música o simplemente descansar un rato. También mereces tiempo para ti."
+    },
+    {
+      "day": 19,
+      "icon": "🎬",
+      "title": "Noche de películas",
+      "message": "Una invitación para elegir una película juntos, preparar algo rico y pasar un buen rato cuando podamos."
+    },
+    {
+      "day": 20,
+      "icon": "🎶",
+      "title": "Una melodía para diciembre",
+      "message": "Otra canción para acompañar este mes. Que sea un pequeño descanso entre tantas cosas por hacer.",
+      "song": {
+        "name": "Perfect — Ed Sheeran",
+        "url": "https://open.spotify.com/search/Perfect%20%E2%80%94%20Ed%20Sheeran"
+      }
+    },
+    {
+      "day": 21,
+      "icon": "✨",
+      "title": "Un pequeño deseo",
+      "message": "Para hoy te deseo calma, alegría y un momento que puedas recordar con cariño. No hace falta que sea algo enorme."
+    },
+    {
+      "day": 22,
+      "icon": "🖼️",
+      "title": "Nuestra galería de momentos",
+      "message": "Hoy celebramos las pequeñas historias, las conversaciones y las risas que hacen que un día normal se vuelva especial."
+    },
+    {
+      "day": 23,
+      "icon": "✉️",
+      "title": "Antes de Navidad",
+      "message": "Ya falta poquito para Navidad. Gracias por compartir parte de este diciembre conmigo. Espero que disfrutes estas fechas con las personas que quieres."
+    },
+    {
+      "day": 24,
+      "icon": "🎁",
+      "title": "Nochebuena contigo",
+      "message": "Feliz Nochebuena, Andrea. Deseo que tengas una noche llena de paz, cariño y momentos bonitos. Me alegra poder compartir este detalle contigo."
+    },
+    {
+      "day": 25,
+      "icon": "🎄",
+      "title": "¡Feliz Navidad!",
+      "message": "Que esta Navidad te regale tranquilidad, alegría y muchas sonrisas. Espero que disfrutes de un día muy especial junto a las personas que quieres.",
+      "song": {
+        "name": "Santa Tell Me — Ariana Grande",
+        "url": "https://open.spotify.com/search/Santa%20Tell%20Me%20%E2%80%94%20Ariana%20Grande"
+      }
+    },
+    {
+      "day": 26,
+      "icon": "🌸",
+      "title": "Un día para ti",
+      "message": "Después de la Navidad, también mereces descansar. Hoy el regalo es un recordatorio de que está bien tomarse un tiempo para uno mismo."
+    },
+    {
+      "day": 27,
+      "icon": "🗺️",
+      "title": "Lugares por descubrir",
+      "message": "Hay tantos lugares que podemos conocer y planes por imaginar. Algún día podemos elegir uno juntos, sin apuros."
+    },
+    {
+      "day": 28,
+      "icon": "😂",
+      "title": "Un motivo para reír",
+      "message": "Hoy quiero celebrar las bromas, las conversaciones inesperadas y todos esos momentos que nos sacan una sonrisa."
+    },
+    {
+      "day": 29,
+      "icon": "⭐",
+      "title": "Deseos para 2027",
+      "message": "Deseo que el próximo año traiga nuevas oportunidades, tranquilidad y metas cumplidas para ti. Que puedas seguir creciendo a tu manera."
+    },
+    {
+      "day": 30,
+      "icon": "🎞️",
+      "title": "Gracias, 2026",
+      "message": "Antes de cerrar el año, quiero agradecer por los momentos que compartimos y por las cosas que hemos aprendido. Cada recuerdo tiene su lugar."
+    },
+    {
+      "day": 31,
+      "icon": "🎆",
+      "title": "Un nuevo capítulo",
+      "message": "Andrea, llegamos al último día de este calendario. Gracias por abrir cada pequeño detalle. Que el 2027 sea un año de nuevas experiencias, alegría y respeto mutuo. ¡Feliz Año Nuevo!",
+      "song": {
+        "name": "New Year's Day — Taylor Swift",
+        "url": "https://open.spotify.com/search/New%20Year%27s%20Day%20%E2%80%94%20Taylor%20Swift"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Coloca aquí las fotografías, audios o videos propios que quieras añadir al calendario, con consentimiento. Vincúlalos desde config.json según las instrucciones del archivo LEEME.txt principal.
