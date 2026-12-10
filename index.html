@@ -13,6 +13,83 @@
     <script src="app.js" defer></script>
 </head>
 
+<!-- PORTADA NAVIDEÑA -->
+
+<dialog id="welcomeDoor" aria-labelledby="welcomeTitle">
+
+    <div class="welcome-content">
+
+        <p class="welcome-eyebrow">
+            DICIEMBRE HA LLEGADO
+        </p>
+
+        <h1 id="welcomeTitle">
+            Joaquín te preparó<br>
+            <em>esto, Richi.</em>
+        </h1>
+
+        <button class="door-frame"
+                id="openChristmas"
+                type="button"
+                aria-label="Abrir calendario">
+
+            <span class="door-leaf" aria-hidden="true">
+
+                <span class="door-wreath">
+                    <span class="wreath-bow">🎀</span>
+                </span>
+
+                <span class="door-name">
+                    Richi ♡
+                </span>
+
+                <span class="door-knob"></span>
+
+            </span>
+
+        </button>
+
+        <p class="welcome-instruction">
+            Presiona la puerta para abrirlo
+        </p>
+
+        <span class="welcome-date">
+            09 — 31 DICIEMBRE 2026
+        </span>
+
+        <p class="welcome-footer">
+            Un pequeño detalle para ti ♡
+        </p>
+
+    </div>
+
+</dialog>
+
+<script>
+    (() => {
+        const portada = document.getElementById('welcomeDoor');
+        const puerta = document.getElementById('openChristmas');
+
+        portada.showModal();
+
+        puerta.addEventListener('click', () => {
+            if (puerta.disabled) return;
+
+            puerta.disabled = true;
+            puerta.classList.add('opening');
+
+            const reduced = window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            ).matches;
+
+            setTimeout(() => {
+                portada.close();
+                document.getElementById('todayBtn')?.focus();
+            }, reduced ? 0 : 850);
+        });
+    })();
+</script>
+
 <body>
 
     <div class="snow" id="snow" aria-hidden="true"></div>
