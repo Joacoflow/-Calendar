@@ -2,50 +2,45 @@
   "recipient": "Andrea Rissi",
   "sender": "Joaquín",
   "days": [
-    
-{
-  "day": 9,
-  "icon": "💌",
-  "title": "Un detallito para ti",
-  "message": "Hola, Andre. Perdón si no son regalos que digas «¡nicagando!», JAJAJA. Son normalitos, pero esto ya estaba pensando en hacértelo desde hace tiempo.\n\nQuiero que cada vez que entres a gestión o te levantes puedas ver tu sorpresita, en vez de estar en TikTok, ¿sí?\n\nTQM, Andre. Gracias por todo. ♡"
-},
-{
-  "day": 10,
-  "icon": "☕",
-    "title": "Vale por un Juan Valdez",
-"message": "Hola, Andre. Hoy empezamos a trabajar nuevamente después del feriado. ¡Espero que te vaya muy bien, sí!\n\nHoy te estás ganando un vale para tomar un Juan Valdez y pasear juntos. Espero que te mejores pronto de la gripe.\n\n¿Recuerdas cuando estornudaste por primera vez delante de mí? JAKSKSKSKA, no sabes cuánto me emocioné. Aunque parezca algo simple, fue una anécdota muy bonita y un momento que me hizo muy feliz. Gracias por salir conmigo, espero que pronto podamos salir muchas veces más.\n\nIgual, discúlpame por estos días en los que hemos peleado o discutido. Reconozco que he cometido errores y te pido perdón. Quiero que aprendamos a resolver nuestras diferencias juntos, escuchándonos y comprendiéndonos cada vez más. En realidad, quiero que seas la persona con quien comparta mi futuro.\n\nParece que el destino nos pone algunos baches en el camino, ¿no? XD. Pero JAKSKSKSKA, espero que podamos aprender de ellos y seguir construyendo algo bonito juntos. Nunca olvides que te quiero muchísimo, ¿sí?\n\nEmpieza un bonito día de gestión y déjame bien en indicadores, JAJAJA. Confío mucho en ti porque sé que eres muy buena en lo que haces, mi futura AD de Interbank, mi Andreita, mi Richi linda.\n\nTe quiero muchoooo. ♡"
-  
-},
-{
-  "day": 11,
-  "icon": "🎬",
-  "title": "¿Cine o caminata?",
-"message": "Hola, mi Richi linda. Amorcito, sé que estabas con tu regla, igual espero que ya te estés sintiendo mucho mejor, ¿sí? Espero que pronto me invites comida a mí o a mi mamá, JAKSKSKSKA, porque en serio cocinas rico. Con esa foto que me mandaste y las que antes me mandabas, amor, es top.\n\nMe gusta escucharte al dormir, me gusta cómo susurras, cómo me besas, cómo me abrazas, cómo me miras, tus ojos, tu cabello, todooo. Eres muy linda, incluso cuando tu cabello todavía no está peinado, JAKSKSKSKA.\n\nIgual quiero decirte que desde que te conocí me pareciste una persona muy especial para mí. Siempre me pareciste muy tierna y quiero que sepas que me gustas muchísimo. Quiero cuidarte, acompañarte y seguir estando contigo. Eres la persona que elijo, la que me da paz y me anima a seguir trabajando día a día, y con quien quiero compartir mi futuro.\n\nDe igual manera, te agradezco muchísimo por todo y lo siento si a veces no te digo que eres linda cuando nos vemos. Es porque soy tímido y porque ASJDKAJSKD, me pongo nervioso, pero en serio te ves muy linda, amorcito, ¿sí?\n\nIgual hoy, si quieres, podemos ir al cine con lo que me han pagado o sino caminamos hasta tu casa haciendo cositas bonitas. Me comentas al WhatsApp, ¿sí?\n\nTe dedico esta música, amorcito, para que la escuches y te acuerdes de mí. ¡RICHIIIIIIII!\n\nNada, Andre, espero que hoy te vaya muy bien en gestión. Te quiero muchoooo, mi Andreita, mi Richi linda. ♡",
-  "song": {
-    "name": "Bésame — Ricardo Montaner",
-    "url": "https://open.spotify.com/search/Besame%20Ricardo%20Montaner"
-  }
-},
-
+    {
+      "day": 9,
+      "icon": "💌",
+      "title": "Un detallito para ti",
+      "message": "Hola, Andre. Perdón si no son regalos que digas «¡nicagando!», JAJAJA. Son normalitos, pero esto ya estaba pensando en hacértelo desde hace tiempo.\n\nQuiero que cada vez que entres a gestión o te levantes puedas ver tu sorpresita, en vez de estar en TikTok, ¿sí?\n\nTQM, Andre. Gracias por todo. ♡"
+    },
+    {
+      "day": 10,
+      "icon": "☕",
+      "title": "Vale por un Juan Valdez",
+      "message": "Hola, Andre. Hoy empezamos a trabajar nuevamente después del feriado. ¡Espero que te vaya muy bien, sí!\n\nHoy te estás ganando un vale para tomar un Juan Valdez y pasear juntos. Espero que te mejores pronto de la gripe.\n\n¿Recuerdas cuando estornudaste por primera vez delante de mí? JAKSKSKSKA, no sabes cuánto me emocioné. Aunque parezca algo simple, fue una anécdota muy bonita y un momento que me hizo muy feliz. Gracias por salir conmigo, espero que pronto podamos salir muchas veces más.\n\nIgual, discúlpame por estos días en los que hemos peleado o discutido. Reconozco que he cometido errores y te pido perdón. Quiero que aprendamos a resolver nuestras diferencias juntos, escuchándonos y comprendiéndonos cada vez más. En realidad, quiero que seas la persona con quien comparta mi futuro.\n\nParece que el destino nos pone algunos baches en el camino, ¿no? XD. Pero JAKSKSKSKA, espero que podamos aprender de ellos y seguir construyendo algo bonito juntos. Nunca olvides
+    },
+    {
+      "day": 11,
+      "icon": "🎬",
+      "title": "¿Cine o caminata?",
+      "message": "Hola, mi Richi linda. Amorcito, sé que estabas con tu regla, igual espero que ya te estés sintiendo mucho mejor, ¿sí? Espero que pronto me invites comida a mí o a mi mamá, JAKSKSKSKA, porque en serio cocinas rico. Con esa foto que me mandaste y las que antes me mandabas, amor, es top.\n\nMe gusta escucharte al dormir, me gusta cómo susurras, cómo me besas, cómo me abrazas, cómo me miras, tus ojos, tu cabello, todooo. Eres muy linda, incluso cuando tu cabello todavía no está peinado, JAKSKSKSKA.\n\nIgual quiero decirte que desde que te conocí me pareciste una persona muy especial para mí. Siempre me pareciste muy tierna y quiero que sepas que me gustas muchísimo. Quiero cuidarte, acompañarte y seguir estando contigo. Eres la persona que elijo, la que me da paz y me anima a seguir trabajando día a día, y con quien quiero compartir mi futuro.\n\nDe igual manera, te agradezco muchísimo por todo y lo siento si a veces no te digo que eres linda cuando nos vemos. Es porque s
+      "song": {
+        "name": "Bésame — Ricardo Montaner",
+        "url": "https://open.spotify.com/search/Besame%20Ricardo%20Montaner"
+      }
+    },
     {
       "day": 12,
       "icon": "💌",
       "title": "Unas palabras para ti, Richi",
-      "message": "Hola, Richi. Perdón si te hice pasar una mala noche. Todo el día de ayer estaba tratando de enviarte mensajes, pero no lograba hacerlo porque no tenía señal. Vi a tu amigo Junior y a mis amigos de mi promo. Igual, no hice nada, puedes preguntarle a cualquiera de los que estuvieron ahí.\n\nPerdón por haber sido un idiota y por haber estado con un humor de mierda ayer. Estaba molesto, pero sé que eso no es una excusa para haberte tratado así ni para haberte hecho sentir mal. En sí, perdón por todo.\n\nSi ya no quieres verme o ya no quieres nada conmigo, voy a respetar tu decisión. Igual, este calendario seguirá activo porque, al fin y al cabo, lo hice para ti.\n\nY nada, perdón por todo. Parece que solo sé pedir perdón, JAJAJA. Es que trato de estar bien contigo, solamente que también me duele escuchar algunas cosas que me dices. Quiero que estemos bien, pero reconozco que la cagué, como dices, por haberte dicho esa palabra y por no haberle quitado el follow en IG. Perdón, Andre.\n\nGracias por todo. Eres muy linda, una chica muy buena y demasiado buena operativa. Siempre he valorado nuestra relación. No hay día en que no piense en ti. Siempre estoy pensando en qué estará haciendo Andrea o cómo manejaría esta llamada Andrea, JAKSKSKSKA. Estoy un poquito loco por ti, bueno, diría que mucho.\n\nSé que estoy repitiendo demasiado la palabra perdón y entiendo que, por todo lo que pasó, las palabras quizá ya no sean suficientes. Quiero demostrarte con mis acciones que puedo hacer las cosas mejor.\n\nEspero que tengas un bonito cierre de semana en el trabajo. Yo seguramente estaré escuchando mis músicas tristes, ASJDKAJSDKAS, y tomando un ratito para ordenar mis pensamientos.\n\nIgual, ayer solamente salí porque era una reunión de todos los del trabajo. Vi a mis otros compañeros y me encantó hablar con ellos porque les pregunté sobre mi carrera. Me dijeron que las vacantes salen cada dos años, ¿sabes? JAKSKSKSKA, DOS AÑOS esperando para cambiar de vacante.\n\nTambién me comentaron sobre el puesto junior, que es como trainee, y que poco a poco los van mandando a CCGG. Mis otros APs también están ahí en sus cositas, como dices tú, AJSKDJAKDJSKA.\n\nPero bueno, Andreita, quería contarte esas cositas también, porque me gusta compartir contigo lo que me pasa durante el día.\n\nDiscúlpame por todo, Richi. Te quiero muchísimo y espero que podamos conversar con calma cuando te sientas preparada. Que tengas un bonito día, ¿sí? ♡"
+      "message": "Hola, Richi. Perdón si te hice pasar una mala noche. Todo el día de ayer estaba tratando de enviarte mensajes, pero no lograba hacerlo porque no tenía señal. Vi a tu amigo Junior y a mis amigos de mi promo. Igual, no hice nada, puedes preguntarle a cualquiera de los que estuvieron ahí.\n\nPerdón por haber sido un idiota y por haber estado con un humor de mierda ayer. Estaba molesto, pero sé que eso no es una excusa para haberte tratado así ni para haberte hecho sentir mal. En sí, perdón por todo.\n\nSi ya no quieres verme o ya no quieres nada conmigo, voy a respetar tu decisión. Igual, este calendario seguirá activo porque, al fin y al cabo, lo hice para ti.\n\nY nada, perdón por todo. Parece que solo sé pedir perdón, JAJAJA. Es que trato de estar bien contigo, solamente que también me duele escuchar algunas cosas que me dices. Quiero que estemos bien, pero reconozco que la cagué, como dices, por haberte dicho esa palabra y por no haberle quitado el follow en IG. Perd
     },
-   {
-  "day": 13,
-  "icon": "💗",
-  "title": "Nuestra fecha oficial, Richi",
-  "message": "Hola, Richi. Amorcito, quiero agradecerte por todo lo que hicimos ayer, 12 de diciembre. Me alegra muchísimo que hayamos hecho varias cosas lindas, que hayamos disfrutado juntos y que te hayas llevado varios premios, JAKSKSKSKA. En sí, te agradezco mucho por todo el tiempo que hemos estado juntos, Andre, ¿sí?\n\nAhora, el día de hoy, ya somos novios oficialmente. Nuestra fecha será el 12 de diciembre. Todo estaba planeado, ASJDKASJDKAS, ¿sí, ya? ♡\n\nGracias por tu regalo, Andre. En serio me sorprendió muchísimo, no me lo esperaba. Quiero que tengamos muchas dates a partir de ahora. Si bien es cierto, no todo tiene que ser caro para pasarla bonito, simplemente quiero que estemos juntos y hagamos varias cositas, amorcito.\n\nDe igual manera, perdón por todo lo que pasó anteriormente. Quiero estar bien contigo, ¿sí? Y perdón por ser huevón a veces, JAKSKSKSKA. Ayer la pasamos demasiado bien, pasó de todooo, ASJKDSAJKDJASK. Siento que eres mi amuleto de la suerte, mi Andreita, mi Richi linda.\n\nLA VERDAD, CADA DÍA QUE NOS VEMOS ES UNA FELICIDAD PARA MÍ. ES COMO SI ACTIVARAS UN BOTÓN DE FELICIDAD INTERNA Y ME HICIERAS LOS DÍAS MÁS FELICES, RISSIIII. ♡\n\nSé que algunos días quizás te aburra verme tanto, JAKSKSKSKA, pero es que simplemente me gusta verte. Igual quiero respetar tus tiempos y que podamos hacer muchas cosas bonitas juntos.\n\nMe gustas muchísimo, Andre. Quiero seguir estando a tu lado, cuidarte, acompañarte y compartir muchas experiencias contigo. Espero que sigamos teniendo muchas saliditas, risas y anécdotas bonitas, amorcito.\n\nDisfruta mucho tu regalito de Navidad, ¿sí? Gracias por todos los momentos que compartimos.\n\nFELIZ 13 DE DICIEMBRE, MI ANDREITA, MI RICHI LINDA. NUESTRA FECHA OFICIAL. TE QUIERO MUCHOOOO. ♡\n\nAHHHH, Y NO TE OLVIDES DE CANJEAR TU CAFECITO DE JUAN VALDEZ. Hoy no hay premio nuevo porque todavía no has canjeado el cafecito, JAKSKSKSKA. Tienes un vale pendiente conmigo, señorita Richi. Así que ya sabes, ¿oki?\n\nBueno, ahora sí, chaoooo, JAKSKSKSKA. TQM, mi Andreita linda. ♡"
-},
-    
     {
-  "day": 14,
-  "icon": "💗",
-  "title": "De una chica molestosa a mi enamorada",
-  "message": "Holaaaa, Andre, mi bombón. Hoy volverás a trabajar, gor. Ten en cuenta que puedes contar conmigo, ¿sí? Si algún día te sientes frustrada o tienes un día complicado, está bien sentirte así, oki, gor. No tienes que resolver todo solita. Te quiero mucho y quiero apoyarte.\n\n¿Recuerdas la primera vez que nos vimos? Me diste la impresión de ser una chica toda molestosa, JAKSKSKSKAKA, y míranos ahora, SOMOS NOVIOSSSS. Quién lo diría, ¿no? ASJDKASJDKAS.\n\nMe encantan todas esas cositas que tienes, mor. Me encanta cuando sonríes, cuando me envías mensajes y cuando me cuentas tus cositas. Me siento muy felizzzz, como un niño, JAKSKSKSKA. Igual, gor, te quiero mucho y me gustas muchoooo, ¿sí?\n\nHoy es lunes, inicio de semana. Espero que te vaya súper bien en gestión, mi futura AD. Confío mucho en ti y en lo buena que eres haciendo tus cosas.\n\nAHHHH, Y AQUÍ VIENE LA PREGUNTA DEL DÍA: ¿Te gustaría que pasemos juntos el 24 o el 31 de diciembre, gor? JIJIJI, JAKSKSKSKSKA. Me comentas, ¿chi, Andre?\n\nIgual, ya estoy escuchando tu playlist, gor, para nuestra date del 2027. Tenemos varias cositas por hacer y momentos bonitos por compartir.\n\nTE QUIERO MUCHOOOO, SISISISISISIS. ME GUSTAS DEMASIADO, GOR. Que tengas un bonito inicio de semana, mi Andreita, mi Richi linda.\n\nOki, chaoooo. TQM. ♡"
-},
+      "day": 13,
+      "icon": "💗",
+      "title": "Nuestra fecha oficial, Richi",
+      "message": "Hola, Richi. Amorcito, quiero agradecerte por todo lo que hicimos ayer, 12 de diciembre. Me alegra muchísimo que hayamos hecho varias cosas lindas, que hayamos disfrutado juntos y que te hayas llevado varios premios, JAKSKSKSKA. En sí, te agradezco mucho por todo el tiempo que hemos estado juntos, Andre, ¿sí?\n\nAhora, el día de hoy, ya somos novios oficialmente. Nuestra fecha será el 12 de diciembre. Todo estaba planeado, ASJDKASJDKAS, ¿sí, ya? ♡\n\nGracias por tu regalo, Andre. En serio me sorprendió muchísimo, no me lo esperaba. Quiero que tengamos muchas dates a partir de ahora. Si bien es cierto, no todo tiene que ser caro para pasarla bonito, simplemente quiero que estemos juntos y hagamos varias cositas, amorcito.\n\nDe igual manera, perdón por todo lo que pasó anteriormente. Quiero estar bien contigo, ¿sí? Y perdón por ser huevón a veces, JAKSKSKSKA. Ayer la pasamos demasiado bien, pasó de todooo, ASJKDSAJKDJASK. Siento que eres mi amuleto de la suerte, mi And
+    },
+    {
+      "day": 14,
+      "icon": "💗",
+      "title": "De una chica molestosa a mi enamorada",
+      "message": "Holaaaa, Andre, mi bombón. Hoy volverás a trabajar, gor. Ten en cuenta que puedes contar conmigo, ¿sí? Si algún día te sientes frustrada o tienes un día complicado, está bien sentirte así, oki, gor. No tienes que resolver todo solita. Te quiero mucho y quiero apoyarte.\n\n¿Recuerdas la primera vez que nos vimos? Me diste la impresión de ser una chica toda molestosa, JAKSKSKSKAKA, y míranos ahora, SOMOS NOVIOSSSS. Quién lo diría, ¿no? ASJDKASJDKAS.\n\nMe encantan todas esas cositas que tienes, mor. Me encanta cuando sonríes, cuando me envías mensajes y cuando me cuentas tus cositas. Me siento muy felizzzz, como un niño, JAKSKSKSKA. Igual, gor, te quiero mucho y me gustas muchoooo, ¿sí?\n\nHoy es lunes, inicio de semana. Espero que te vaya súper bien en gestión, mi futura AD. Confío mucho en ti y en lo buena que eres haciendo tus cosas.\n\nAHHHH, Y AQUÍ VIENE LA PREGUNTA DEL DÍA: ¿Te gustaría que pasemos juntos el 24 o el 31 de diciembre, gor? JIJIJI, JAKSKSKSKSKA. Me c
     },
     {
       "day": 15,
@@ -99,80 +94,3 @@
         "name": "Perfect — Ed Sheeran",
         "url": "https://open.spotify.com/search/Perfect%20%E2%80%94%20Ed%20Sheeran"
       }
-    },
-    {
-      "day": 21,
-      "icon": "✨",
-      "title": "Un pequeño deseo",
-      "message": "Para hoy te deseo calma, alegría y un momento que puedas recordar con cariño. No hace falta que sea algo enorme."
-    },
-    {
-      "day": 22,
-      "icon": "🖼️",
-      "title": "Nuestra galería de momentos",
-      "message": "Hoy celebramos las pequeñas historias, las conversaciones y las risas que hacen que un día normal se vuelva especial."
-    },
-    {
-      "day": 23,
-      "icon": "✉️",
-      "title": "Antes de Navidad",
-      "message": "Ya falta poquito para Navidad. Gracias por compartir parte de este diciembre conmigo. Espero que disfrutes estas fechas con las personas que quieres."
-    },
-    {
-      "day": 24,
-      "icon": "🎁",
-      "title": "Nochebuena contigo",
-      "message": "Feliz Nochebuena, Andrea. Deseo que tengas una noche llena de paz, cariño y momentos bonitos. Me alegra poder compartir este detalle contigo."
-    },
-    {
-      "day": 25,
-      "icon": "🎄",
-      "title": "¡Feliz Navidad!",
-      "message": "Que esta Navidad te regale tranquilidad, alegría y muchas sonrisas. Espero que disfrutes de un día muy especial junto a las personas que quieres.",
-      "song": {
-        "name": "Santa Tell Me — Ariana Grande",
-        "url": "https://open.spotify.com/search/Santa%20Tell%20Me%20%E2%80%94%20Ariana%20Grande"
-      }
-    },
-    {
-      "day": 26,
-      "icon": "🌸",
-      "title": "Un día para ti",
-      "message": "Después de la Navidad, también mereces descansar. Hoy el regalo es un recordatorio de que está bien tomarse un tiempo para uno mismo."
-    },
-    {
-      "day": 27,
-      "icon": "🗺️",
-      "title": "Lugares por descubrir",
-      "message": "Hay tantos lugares que podemos conocer y planes por imaginar. Algún día podemos elegir uno juntos, sin apuros."
-    },
-    {
-      "day": 28,
-      "icon": "😂",
-      "title": "Un motivo para reír",
-      "message": "Hoy quiero celebrar las bromas, las conversaciones inesperadas y todos esos momentos que nos sacan una sonrisa."
-    },
-    {
-      "day": 29,
-      "icon": "⭐",
-      "title": "Deseos para 2027",
-      "message": "Deseo que el próximo año traiga nuevas oportunidades, tranquilidad y metas cumplidas para ti. Que puedas seguir creciendo a tu manera."
-    },
-    {
-      "day": 30,
-      "icon": "🎞️",
-      "title": "Gracias, 2026",
-      "message": "Antes de cerrar el año, quiero agradecer por los momentos que compartimos y por las cosas que hemos aprendido. Cada recuerdo tiene su lugar."
-    },
-    {
-      "day": 31,
-      "icon": "🎆",
-      "title": "Un nuevo capítulo",
-      "message": "Andrea, llegamos al último día de este calendario. Gracias por abrir cada pequeño detalle. Que el 2027 sea un año de nuevas experiencias, alegría y respeto mutuo. ¡Feliz Año Nuevo!",
-      "song": {
-        "name": "New Year's Day — Taylor Swift",
-        "url": "https://open.spotify.com/search/New%20Year%27s%20Day%20%E2%80%94%20Taylor%20Swift"
-      }
-    }
-  ]
-}
