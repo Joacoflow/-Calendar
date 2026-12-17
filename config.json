@@ -54,25 +54,27 @@
   "title": "Unas cositas para ti, Andre",
   "message": "Holaaaa, Andre, mi Richi linda.\n\nSé que te quedaste sobrepensando y disgustada por lo de la racha, pero lo de mi compañera del sábado, Midori, no tiene nada que ver, Andre. Simplemente somos de Alianza y con Julio la jodemos en el trabajo, nada más. Ella tiene su enamorado, sus compañeros también lo saben y yo no tengo ninguna otra intención con ella.\n\nPerdón si te hice sentir incómoda con eso, gor. Ya no tendré rachas ni chats de ese tipo con nadie porque tampoco es algo importante para mí. En serio, no significa nada más.\n\nIgual, Andre, quiero que sepas que no tengo ninguna intención de serte infiel. A veces tengo mis propias inseguridades, no sé expresarme muy bien y me cuesta decir ciertas cosas, pero valoro muchísimo que me hayas aceptado tal y como soy.\n\nSé que todavía te cuesta confiar en mí, pero estoy tratando de hacer las cosas bien, Andre, y quiero demostrártelo con mis acciones. Tampoco te voy a obligar a que dejes de sobrepensar de un día para otro. Entiendo que la confianza toma tiempo.\n\nEres muy importante para mí, Andre. Me encanta pasar tiempo contigo, salir, caminar, ver películas o simplemente estar a tu lado, gor. Me gusta compartir mis días contigo, así no hagamos nada extraordinario.\n\nDe igual manera, espero que podamos salir y hacer cositas bonitas esta semana. Disfruta mucho tu fiesta del viernes y me avisas si el sábado quieres ir al cine conmigo. Si no puedes o prefieres hacer otra cosa, tranqui, gor, no hay problema. También puedo ir solito, que ya lo he hecho varias veces uu.\n\nYyyyyy, espero que hoy te vaya muy bien en gestión y que ya le saques el TOP 1 a esa Mayra, ASJDKASJDKAS. Y que Sergio te dé tu feedback, gor. Mi futura AD de Interbank, sisisis.\n\nNada, Andre, simplemente quería decirte esas cositas. Espero que tengas una buena gestión, cuídate mucho y recuerda que te quiero muchoooo.\n\nOki, chaoooo, mi Andreita, mi Richi linda. TQM. ♡"
   },
-    {
-      "day": 17,
-      "icon": "🧩",
-      "title": "Elige nuestro próximo plan",
-      "message": "Hoy tú eliges. No hay respuesta incorrecta: lo importante es que sea un plan que ambos disfrutemos.",
-      "quiz": {
-        "question": "¿Qué plan te gustaría hacer?",
-        "options": [
-          "Una película",
-          "Salir a comer",
-          "Pasear y conversar"
-        ],
-        "answers": [
-          "¡Buena idea! Podemos elegir la película juntos.",
-          "¡Me gusta! Elegimos un lugar que nos guste a ambos.",
-          "¡Perfecto! Un paseo tranquilo siempre es un buen plan."
-        ]
-      }
-    },
+   {
+  "day": 17,
+  "icon": "💗",
+  "title": "Más momentos bonitos contigo, gor",
+  "message": "Holaaaa, Andre, mi amorcito lindo.\n\nPerdón por todo el tema de las discusiones, gor. No quiero que te pongas ansiosa ni nada de ello. No quiero que sientas ninguna obligación conmigo, simplemente quiero que te sientas segura y tranquila estando conmigo, ¿sí?\n\nDe igual manera, voy a poner de mi parte para que estemos bien, mi Andre. Perdón si estos dos días hemos estado un poquito distantes por las peleas o discusiones, gor.\n\nTú sabes que soy muy cariñoso, JAKSKSKSKAKA. A veces, cuando estamos distantes, me pongo un poquito triste porque extraño tus besitos, tus abrazos y nuestros momentos juntos, amorcito. Simplemente quería que lo supieras, sin que sientas presión por ello.\n\nQuiero verte, salir a caminar de la manito contigo y tener muchos más momentos románticos juntos, ¿sí, gor? Me encanta cuando hacemos nuestras tonterías, cuando nos reímos por cualquier cosa y cuando simplemente disfrutamos de nuestra compañía.\n\nAHHHHH, RECUERDA QUE SIGUE PENDIENTE EL CAFECITO DE JUAN VALDEZ, SEÑORITA RICHI. Y ya se viene una de nuestras dates importantes, NUESTRO CINEEEEEE. A ver qué otras cositas bonitas hacemos juntos, JIJIJI, ASJDKASJDKAS. Terrible, gor.\n\nEspero que el día de hoy te vaya mucho mejor en NPS. Estoy muy orgulloso de ti, MI PRÓXIMA TOP 1, mi futura AD de Interbank, SISISISISISIS. Independientemente de tus indicadores, quiero que sepas que admiro mucho tu esfuerzo y lo buena que eres haciendo tus cosas.\n\nIgual, no te olvides de cuidarte, comer bien y descansar cuando puedas, gor.\n\nQuiero que tengamos más saliditas, más risas, más caminatas de la manito y muchos recuerdos bonitos. Me gustas muchoooo, Andreita.\n\nTE QUIERO MUCHOOOO, MI AMORCITO LINDO, MI RICHI LINDA. Espero que tengas una bonita gestión.\n\nOki, chaoooo, gor. TQM. ♡",
+  "quiz": {
+    "question": "¿Qué date te gustaría que prepare para nosotros, gor?",
+    "options": [
+      "Ir al cine 🎬",
+      "Canjear mi cafecito ☕",
+      "Salir a comer 🍔",
+      "Caminar de la manito 💗"
+    ],
+    "answers": [
+      "SISISISISIS, nuestro cineeeeee, gor.",
+      "POR FINNNN, JAKSKSKSKAKA. Cafecito pendiente.",
+      "Oki, gor, buscamos algo rico para comer juntos.",
+      "Me encanta ese plan. Caminamos y conversamos de nuestras cositas. TQM."
+    ]
+  }
+},
     {
       "day": 18,
       "icon": "🍫",
