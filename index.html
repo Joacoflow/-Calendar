@@ -91,6 +91,32 @@
     })();
 </script>
 
+<!-- PANTALLA DE COLLAGE Y MÚSICA -->
+<dialog id="collageDialog" aria-label="Collage de fotos">
+    <button class="close collage-close" id="closeCollage" aria-label="Cerrar">×</button>
+
+    <div class="collage-layout">
+
+        <div class="collage-grid">
+            <img src="collage1.jpeg" alt="Foto 1" onerror="this.remove()">
+            <img src="collage2.jpeg" alt="Foto 2" onerror="this.remove()">
+            <img src="collage3.jpeg" alt="Foto 3" onerror="this.remove()">
+            <img src="collage4.jpeg" alt="Foto 4" onerror="this.remove()">
+            <img src="collage5.jpeg" alt="Foto 5" onerror="this.remove()">
+            <img src="collage6.jpeg" alt="Foto 6" onerror="this.remove()">
+        </div>
+
+        <aside class="vinyl-panel">
+            <div class="vinyl" id="vinyl" aria-hidden="true">
+                <img src="foto-lateral.jpg" alt="" onerror="this.remove()">
+            </div>
+            <p class="song-title">Nuestra canción ♡</p>
+            <button id="playBtn" class="primary" type="button">▶ Reproducir</button>
+            <audio id="music" src="musica.mp3" loop preload="none"></audio>
+        </aside>
+
+    </div>
+</dialog>
 <body>
 
     <div class="snow" id="snow" aria-hidden="true"></div>
