@@ -82,6 +82,15 @@ function show(day){
     img.onerror=()=>img.remove();
     extras.append(img);
   }
+  if(day.voucher){
+    const v=document.createElement('div');v.className='voucher';
+    const label=document.createElement('span');label.className='voucher-label';label.textContent=day.voucher.label||'Canjear';
+    const box=document.createElement('div');box.className='voucher-box';
+    const text=document.createElement('strong');text.textContent=day.voucher.text||'';
+    const note=document.createElement('small');note.textContent=day.voucher.note||'';
+    box.append(text,note);
+    v.append(label,box);extras.append(v);
+  }
   if(day.media&&safeUrl(day.media.src)){
     const type=day.media.type;
     if(['image','audio','video'].includes(type)){
