@@ -48,8 +48,9 @@ function render(){
   $('progress').max=config.days.length;
   $('progress').value=total;
   const today=config.days.find(d=>dateOf(d)===currentDate);
-  $('todayBtn').disabled=!today;
-  $('todayBtn').textContent=today?'Abrir sorpresa de hoy ✧':currentDate<dateFor(9)?'Próximamente ✧':'Calendario completo ♡';
+  const ahoraVeEsto=currentDate>='2027-01-01'&&opened.has(1);
+  $('todayBtn').disabled=!today&&!ahoraVeEsto;
+  $('todayBtn').textContent=ahoraVeEsto?'Ahora ve esto ✧':today?'Abrir sorpresa de hoy ✧':currentDate<dateFor(9)?'Próximamente ✧':'Calendario completo ♡';
 }
 
 function tick(){
@@ -150,7 +151,10 @@ function snow(){
 }
 
 $('snowBtn').addEventListener('click',()=>{const on=$('snow').hidden;$('snow').hidden=!on;$('snowBtn').setAttribute('aria-pressed',String(on));$('snowBtn').textContent=on?'❄ Nieve activada':'❄ Activar nieve';});
-$('todayBtn').addEventListener('click',()=>{const d=config?.days.find(d=>dateOf(d)===localDate());if(d)show(d);});
+$('todayBtn').addEventListener('click',()=>{
+  if(localDate()>='2027-01-01'&&opened.has(1)){$('collageDialog').showModal();return;}
+  const d=config?.days.find(d=>dateOf(d)===localDate());if(d)show(d);
+});
 $('closeDialog').onclick=()=> $('surpriseDialog').close();
 $('doneBtn').onclick=()=> $('surpriseDialog').close();
 $('surpriseDialog').addEventListener('click',e=>{if(e.target===$('surpriseDialog'))$('surpriseDialog').close();});
@@ -159,6 +163,27 @@ $('surpriseDialog').addEventListener('close',()=>{
   const button=[...$('calendar').children].find(b=>b.querySelector('.number')?.textContent===String(activeDay));
   button?.focus();
 });
+
+const music=$('music');
+$('playBtn').addEventListener('click',async()=>{
+  if(music.paused){
+    await music.play().catch(()=>{});
+    $('playBtn').textContent='❚❚ Pausar';
+    $('vinyl').classList.add('spinning');
+  }else{
+    music.pause();
+    $('playBtn').textContent='▶ Reproducir';
+    $('vinyl').classList.remove('spinning');
+  }
+});
+$('closeCollage').onclick=()=>$('collageDialog').close();
+$('collageDialog').addEventListener('close',()=>{
+  music.pause();
+  music.currentTime=0;
+  $('playBtn').textContent='▶ Reproducir';
+  $('vinyl').classList.remove('spinning');
+});
+$('collageDialog').addEventListener('click',e=>{if(e.target===$('collageDialog'))$('collageDialog').close();});
 
 async function init(){
   try{
