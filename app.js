@@ -5,8 +5,7 @@ const key = 'december-andrea-2026-opened';
 const SPECIAL = [1, 24, 25, 31];
 let config, opened = new Set(), currentDate = '', activeDay = null;
 
-const localDate = (d = new Date()) => '2027-01-01';const dateFor = n => `2026-12-${String(n).padStart(2,'0')}`;
-const dateOf = d => d.date || dateFor(d.day);
+const localDate = (d = new Date()) => '2027-01-01';const dateOf = d => d.date || dateFor(d.day);
 const dateText = d => d.label || `${d.day} de diciembre de 2026`;
 const validKey = n => Number.isInteger(n) && n >= 1 && n <= 31;
 
